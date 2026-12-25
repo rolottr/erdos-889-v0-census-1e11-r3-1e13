@@ -1,0 +1,4 @@
+COVER889 mode=0 A=100000000000 B=300000000000 H=383 pairs=92407 max_t=504695 buckets=522193212 uncov=45936 fb_checks=518399 max_fb_k=12 exceptions=0 elapsed=22.119s
+COVER889 mode=0 A=300000000000 B=1000000000000 H=577 pairs=165086 max_t=734298 buckets=1213171578 uncov=18559 fb_checks=245539 max_fb_k=10 exceptions=0 elapsed=55.232s
+COVER889 mode=0 A=1000000000000 B=3000000000000 H=769 pairs=322936 max_t=1255189 buckets=2600780235 uncov=521 fb_checks=7107 max_fb_k=4 exceptions=0 elapsed=158.068s
+COVER889 mode=0 A=3000000000000 B=10000000000000 H=1433 pairs=670455 max_t=1203143 buckets=4884856944 uncov=630 fb_checks=12176 max_fb_k=5 exceptions=0 elapsed=314.477s
